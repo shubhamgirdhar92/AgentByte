@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AgentByte AI - Turn Support Into Sales</title>
+    <title>AgentByte | Ecommerce - Turn Words Into Profits</title>
     <style>
         * {
             margin: 0;
@@ -47,6 +47,11 @@
             font-size: 24px;
             font-weight: 800;
             color: #6366f1;
+        }
+
+        .logo-highlight {
+            color: #f59e0b;
+            font-weight: 600;
         }
 
         .nav-links {
@@ -111,17 +116,21 @@
         }
 
         .hero h1 {
-            font-size: 3.5rem;
+            font-size: 3.8rem;
             font-weight: 800;
             margin-bottom: 20px;
             line-height: 1.1;
+            background: linear-gradient(135deg, #ffffff, #fbbf24);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .hero .subtitle {
             font-size: 1.3rem;
             margin-bottom: 30px;
             opacity: 0.9;
-            max-width: 600px;
+            max-width: 650px;
             margin-left: auto;
             margin-right: auto;
         }
@@ -132,14 +141,14 @@
             border-radius: 12px;
             padding: 25px;
             margin: 40px auto 0;
-            max-width: 500px;
+            max-width: 550px;
             border: 1px solid rgba(255, 255, 255, 0.2);
         }
 
         .stats {
             display: flex;
             justify-content: center;
-            gap: 40px;
+            gap: 50px;
             margin-bottom: 15px;
         }
 
@@ -148,15 +157,17 @@
         }
 
         .stat-number {
-            font-size: 2.5rem;
+            font-size: 2.8rem;
             font-weight: 800;
             display: block;
             color: #fbbf24;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
         }
 
         .stat-label {
             font-size: 0.9rem;
             opacity: 0.8;
+            font-weight: 500;
         }
 
         /* Features Section */
@@ -171,22 +182,23 @@
         }
 
         .section-header h2 {
-            font-size: 2.5rem;
+            font-size: 2.8rem;
             font-weight: 700;
             margin-bottom: 15px;
             color: #1e293b;
         }
 
         .section-header p {
-            font-size: 1.2rem;
+            font-size: 1.3rem;
             color: #64748b;
             max-width: 600px;
             margin: 0 auto;
+            font-style: italic;
         }
 
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
             gap: 40px;
         }
 
@@ -202,23 +214,43 @@
         }
 
         .feature-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            transform: translateY(-8px);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.2);
         }
 
-        .feature-card::before {
+        .feature-card:nth-child(1)::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
             height: 4px;
-            background: linear-gradient(90deg, #6366f1, #8b5cf6);
+            background: linear-gradient(90deg, #ef4444, #f97316);
+        }
+
+        .feature-card:nth-child(2)::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+        }
+
+        .feature-card:nth-child(3)::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #10b981, #059669);
         }
 
         .feature-icon {
-            width: 60px;
-            height: 60px;
+            width: 65px;
+            height: 65px;
             background: linear-gradient(135deg, #6366f1, #8b5cf6);
             border-radius: 12px;
             display: flex;
@@ -226,11 +258,11 @@
             justify-content: center;
             margin-bottom: 25px;
             color: white;
-            font-size: 24px;
+            font-size: 28px;
         }
 
         .feature-card h3 {
-            font-size: 1.4rem;
+            font-size: 1.5rem;
             font-weight: 700;
             margin-bottom: 15px;
             color: #1e293b;
@@ -238,103 +270,158 @@
 
         .feature-card p {
             color: #64748b;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
+            line-height: 1.7;
         }
 
         .feature-demo {
             background: #f1f5f9;
-            border-radius: 8px;
-            padding: 15px;
-            font-family: 'Monaco', monospace;
-            font-size: 12px;
+            border-radius: 10px;
+            padding: 18px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 13px;
             color: #334155;
+            border-left: 4px solid #6366f1;
+        }
+
+        .feature-demo div {
+            margin-bottom: 8px;
+        }
+
+        .feature-demo div:last-child {
+            margin-bottom: 0;
+            font-weight: 600;
+            color: #059669;
         }
 
         /* Integration Section */
         .integration {
-            padding: 80px 0;
+            padding: 100px 0;
             background: white;
         }
 
         .integration-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 60px;
+            gap: 70px;
             align-items: center;
         }
 
         .integration-text h2 {
-            font-size: 2.2rem;
+            font-size: 2.5rem;
             font-weight: 700;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             color: #1e293b;
         }
 
         .integration-text p {
             color: #64748b;
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            line-height: 1.7;
+        }
+
+        .integration-benefits {
+            list-style: none;
+            margin-bottom: 35px;
+        }
+
+        .integration-benefits li {
+            color: #374151;
+            margin-bottom: 12px;
             font-size: 1.1rem;
-            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .integration-benefits li::before {
+            content: '✅';
+            font-size: 1.2rem;
         }
 
         .integration-visual {
             position: relative;
-            height: 300px;
+            height: 350px;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 16px;
+            border-radius: 20px;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
             color: white;
-            font-size: 1.2rem;
-            font-weight: 600;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
         }
 
-        /* CTA Section */
+        .integration-visual-main {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .integration-visual-sub {
+            font-size: 1rem;
+            opacity: 0.8;
+            text-align: center;
+            max-width: 250px;
+        }
+
+        /* Final CTA Section */
         .final-cta {
             background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
             color: white;
-            padding: 80px 0;
+            padding: 100px 0;
             text-align: center;
         }
 
         .final-cta h2 {
-            font-size: 2.5rem;
+            font-size: 2.8rem;
             font-weight: 700;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         .final-cta p {
-            font-size: 1.2rem;
+            font-size: 1.3rem;
             opacity: 0.8;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .cta-buttons {
             display: flex;
-            gap: 20px;
+            gap: 25px;
             justify-content: center;
             flex-wrap: wrap;
+            margin-bottom: 30px;
         }
 
         .btn-primary {
             background: linear-gradient(135deg, #6366f1, #8b5cf6);
             color: white;
-            padding: 15px 30px;
+            padding: 18px 35px;
             border: none;
-            border-radius: 8px;
+            border-radius: 10px;
             font-weight: 600;
             text-decoration: none;
             cursor: pointer;
             font-size: 1.1rem;
             transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.5);
         }
 
         .btn-secondary {
             background: transparent;
             color: white;
-            padding: 15px 30px;
+            padding: 18px 35px;
             border: 2px solid rgba(255, 255, 255, 0.3);
-            border-radius: 8px;
+            border-radius: 10px;
             font-weight: 600;
             text-decoration: none;
             cursor: pointer;
@@ -345,13 +432,20 @@
         .btn-secondary:hover {
             background: rgba(255, 255, 255, 0.1);
             border-color: rgba(255, 255, 255, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .fine-print {
+            margin-top: 25px;
+            font-size: 0.9rem;
+            opacity: 0.6;
         }
 
         /* Animations */
         @keyframes fadeInUp {
             from {
                 opacity: 0;
-                transform: translateY(30px);
+                transform: translateY(40px);
             }
             to {
                 opacity: 1;
@@ -359,14 +453,31 @@
             }
         }
 
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
         .animate-in {
             animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .pulse-animation {
+            animation: pulse 2s ease-in-out infinite;
         }
 
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
-                font-size: 2.5rem;
+                font-size: 2.8rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.1rem;
             }
             
             .nav-links {
@@ -375,17 +486,51 @@
             
             .stats {
                 flex-direction: column;
-                gap: 20px;
+                gap: 25px;
             }
             
             .integration-content {
                 grid-template-columns: 1fr;
-                gap: 40px;
+                gap: 50px;
             }
             
             .cta-buttons {
                 flex-direction: column;
                 align-items: center;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .final-cta h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .hero {
+                padding: 100px 0 60px;
+            }
+
+            .features {
+                padding: 80px 0;
+            }
+
+            .integration {
+                padding: 80px 0;
+            }
+
+            .final-cta {
+                padding: 80px 0;
             }
         }
     </style>
@@ -394,7 +539,7 @@
     <!-- Header -->
     <header class="header">
         <nav class="nav container">
-            <div class="logo">AgentByte AI</div>
+            <div class="logo">AgentByte | <span class="logo-highlight">Ecommerce</span></div>
             <ul class="nav-links">
                 <li><a href="#features">Features</a></li>
                 <li><a href="#integration">Integration</a></li>
@@ -409,9 +554,9 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="animate-in">Turn Support Into Sales</h1>
-                <p class="subtitle animate-in">The AI that reduces support tickets while increasing revenue. Train once, profit forever.</p>
-                <a href="#" class="cta-btn animate-in" style="font-size: 1.1rem; padding: 15px 30px;">Get Started Free</a>
+                <h1 class="animate-in">Turn words into profits</h1>
+                <p class="subtitle animate-in">Turn plain English into AI chatbots that reduce support tickets while increasing revenue. Train once, profit forever.</p>
+                <a href="#" class="cta-btn animate-in pulse-animation" style="font-size: 1.2rem; padding: 18px 35px; margin-top: 10px; display: inline-block;">Get Started Free</a>
                 
                 <div class="social-proof animate-in">
                     <div class="stats">
@@ -424,7 +569,7 @@
                             <span class="stat-label">Cart Value Increase</span>
                         </div>
                     </div>
-                    <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">⚡ Proven results with Narvar & 500+ D2C brands</p>
+                    <p style="margin: 0; font-size: 0.95rem; opacity: 0.85;">⚡ Proven results with Narvar & 500+ Ecommerce/D2C brands</p>
                 </div>
             </div>
         </div>
@@ -444,9 +589,9 @@
                     <h3>Smart Support Automation</h3>
                     <p>Upload your past support tickets and watch AgentByte learn your brand voice, common issues, and perfect responses. Your AI gets smarter with every conversation.</p>
                     <div class="feature-demo">
-                        → Upload: tickets.csv<br>
-                        → Training: 95% accuracy in 10 minutes<br>
-                        → Result: 61% fewer manual tickets
+                        <div>→ Upload: tickets.csv</div>
+                        <div>→ Training: 95% accuracy in 10 minutes</div>
+                        <div>→ Result: 61% fewer manual tickets</div>
                     </div>
                 </div>
                 
@@ -455,20 +600,20 @@
                     <h3>Catalog Intelligence</h3>
                     <p>Your AI becomes a product expert instantly. Upload catalog data and watch it answer detailed product questions, compare items, and guide customers to the perfect purchase.</p>
                     <div class="feature-demo">
-                        → Upload: product_catalog.csv<br>
-                        → AI learns: specs, variants, availability<br>
-                        → Result: Instant product expertise
+                        <div>→ Upload: product_catalog.csv</div>
+                        <div>→ AI learns: specs, variants, availability</div>
+                        <div>→ Result: Instant product expertise</div>
                     </div>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">📈</div>
                     <h3>Revenue-Driving Upsells</h3>
-                    <p>Upload past sales data and AgentByte discovers winning product combinations. It detects cart contents and suggests perfect add-ons that customers actually want.</p>
+                    <p>Upload past sales data, and AgentByte discovers winning product combinations. It detects cart contents and suggests perfect add-ons that customers actually want.</p>
                     <div class="feature-demo">
-                        → Upload: sales_history.csv<br>
-                        → AI discovers: buying patterns<br>
-                        → Result: 33% higher cart values
+                        <div>→ Upload: sales_history.csv</div>
+                        <div>→ AI discovers: buying patterns</div>
+                        <div>→ Result: 33% higher cart values</div>
                     </div>
                 </div>
             </div>
@@ -481,20 +626,18 @@
             <div class="integration-content">
                 <div class="integration-text">
                     <h2>Works With Your Existing Stack</h2>
-                    <p>Already using Gorgias? Perfect. AgentByte plugs right in without disrupting your workflow. Keep your tools, upgrade your results.</p>
-                    <ul style="color: #64748b; margin-bottom: 30px;">
-                        <li style="margin-bottom: 10px;">✅ Seamless Gorgias integration</li>
-                        <li style="margin-bottom: 10px;">✅ No migration required</li>
-                        <li style="margin-bottom: 10px;">✅ 5-minute setup</li>
-                        <li style="margin-bottom: 10px;">✅ Keep your existing workflows</li>
+                    <p>Already using an automation solution? Perfect. AgentByte plugs right in without disrupting your workflow. Keep your tools, upgrade your results.</p>
+                    <ul class="integration-benefits">
+                        <li>Seamless coexistence with the present stack</li>
+                        <li>No migration required</li>
+                        <li>3.9-minute setup</li>
+                        <li>Keep your existing workflows</li>
                     </ul>
                     <a href="#" class="cta-btn">See Integration Demo</a>
                 </div>
                 <div class="integration-visual">
-                    <div>
-                        <div style="margin-bottom: 10px;">🔗 Gorgias + AgentByte</div>
-                        <div style="font-size: 0.9rem; opacity: 0.8;">Your support desk, supercharged with AI</div>
-                    </div>
+                    <div class="integration-visual-main">🔗 Present Stack + AgentByte</div>
+                    <div class="integration-visual-sub">Your support desk, supercharged with AI</div>
                 </div>
             </div>
         </div>
@@ -504,12 +647,12 @@
     <section class="final-cta">
         <div class="container">
             <h2>Ready to Transform Support Into Sales?</h2>
-            <p>Join 500+ D2C brands already reducing tickets and increasing revenue with AgentByte AI</p>
+            <p>Join 500+ Ecommerce/D2C brands already reducing tickets and increasing revenue with AgentByte AI</p>
             <div class="cta-buttons">
                 <a href="#" class="btn-primary">Start Free Trial - No Credit Card</a>
                 <a href="#" class="btn-secondary">Book a Demo</a>
             </div>
-            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.6;">Setup in 10 minutes • 14-day free trial • Cancel anytime</p>
+            <div class="fine-print">Setup in 3.9 minutes • 14-day free trial • Cancel anytime</div>
         </div>
     </section>
 
@@ -551,42 +694,89 @@
                 if (entry.isIntersecting) {
                     entry.target.style.opacity = '1';
                     entry.target.style.transform = 'translateY(0)';
+                    entry.target.classList.add('animate-in');
                 }
             });
         }, observerOptions);
 
-        // Observe feature cards
-        document.querySelectorAll('.feature-card').forEach(card => {
+        // Observe feature cards with staggered animation
+        document.querySelectorAll('.feature-card').forEach((card, index) => {
             card.style.opacity = '0';
-            card.style.transform = 'translateY(30px)';
-            card.style.transition = 'all 0.8s ease';
+            card.style.transform = 'translateY(40px)';
+            card.style.transition = `all 0.8s ease ${index * 0.2}s`;
             observer.observe(card);
         });
 
-        // Interactive demo simulation
+        // Interactive demo simulation with enhanced effects
         document.querySelectorAll('.feature-demo').forEach(demo => {
             demo.addEventListener('mouseenter', () => {
-                demo.style.background = '#e2e8f0';
-                demo.style.transform = 'scale(1.02)';
+                demo.style.background = 'linear-gradient(135deg, #e2e8f0, #f1f5f9)';
+                demo.style.transform = 'scale(1.03)';
+                demo.style.boxShadow = '0 8px 25px rgba(0, 0, 0, 0.1)';
                 demo.style.transition = 'all 0.3s ease';
             });
             
             demo.addEventListener('mouseleave', () => {
                 demo.style.background = '#f1f5f9';
                 demo.style.transform = 'scale(1)';
+                demo.style.boxShadow = 'none';
             });
         });
 
-        // CTA button effects
+        // Enhanced CTA button effects
         document.querySelectorAll('.cta-btn, .btn-primary').forEach(btn => {
             btn.addEventListener('mouseenter', () => {
-                btn.style.transform = 'translateY(-2px) scale(1.05)';
+                btn.style.transform = 'translateY(-3px) scale(1.05)';
             });
             
             btn.addEventListener('mouseleave', () => {
                 btn.style.transform = 'translateY(0) scale(1)';
             });
         });
+
+        // Add floating animation to hero CTA
+        const heroCTA = document.querySelector('.pulse-animation');
+        if (heroCTA) {
+            setInterval(() => {
+                heroCTA.style.boxShadow = '0 8px 30px rgba(99, 102, 241, 0.6)';
+                setTimeout(() => {
+                    heroCTA.style.boxShadow = '0 4px 15px rgba(99, 102, 241, 0.3)';
+                }, 1000);
+            }, 3000);
+        }
+
+        // Stats counter animation
+        const animateStats = () => {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const target = parseInt(stat.textContent);
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(current) + '%';
+                }, 40);
+            });
+        };
+
+        // Trigger stats animation when visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        const statsSection = document.querySelector('.social-proof');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
     </script>
 </body>
 </html>
